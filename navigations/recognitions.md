@@ -8,6 +8,10 @@ permalink: /recognitions
 - Recipient of Pat On the Back, for getting a appreciation of the work from the client. <br> <br>
 <object data="{{ site.baseurl }}/navigations/images/pat_on_the_back.pdf#view=FitH" width="650" height="1000" type='application/pdf'></object>
 
+## Team Award (October 2025)
+- Recognized for exceptional teamwork and consistent delivery of high-quality insights, earning strong client appreciation for excellence and timeliness. <br> <br>
+![Team Award]({{ site.baseurl }}/navigations/images/recognitions/Team Award - October 2025.jpg "Team Award")
+
 ## Glory Awards (May 2023)
 - Recipient of the prestigious Adidas Glory Awards at Infosys, in pursuit of exceptional performance within the project. <br> <br>
 ![Glory Award]({{ site.baseurl }}/navigations/images/adidas_rise.PNG "Glory Awards") 
