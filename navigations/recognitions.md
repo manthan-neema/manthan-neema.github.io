@@ -4,6 +4,12 @@ title: Awards
 permalink: /recognitions
 ---
 
+## Team Award (February 2026)
+- Recipient of the "Pat on the Back" recognition for outstanding contribution to the CVO Performance Testing project. Recognized for analyzing system performance, evaluating workloads, and delivering clear, actionable insights that improved stability and customer satisfaction.
+    <br>
+
+![Team Award]({{ site.baseurl }}/navigations/images/recognitions/Team Award - February 2026.jpg "Team Award")
+
 ## Pat On The Back (March 2024)
 - Recipient of Pat On the Back, for getting a appreciation of the work from the client. <br> <br>
 <object data="{{ site.baseurl }}/navigations/images/pat_on_the_back.pdf#view=FitH" width="650" height="1000" type='application/pdf'></object>
