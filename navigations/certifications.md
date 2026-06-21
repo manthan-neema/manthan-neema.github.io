@@ -3,7 +3,24 @@ layout: page
 title: Certifications
 permalink: /certifications
 ---
+- 
+<a title="View Certificate" href="https://drive.google.com/file/d/1GjUdfnFAgqFj3PzMRAJ6eBMWv8aKAkLt/view?usp=drive_link" target="_blank">Claude 101</a>
 
+        Anthropic
+        Issued On: June 2026
+ 
+- 
+<a title="View Certificate" href="https://drive.google.com/file/d/1rQUXUEZh_VfNrvk5C3fNdpDcAy_tFGFv/view?usp=drive_link" target="_blank">AI Fluency for Small Business</a>
+
+        Anthropic
+        Issued On: June 2026
+ 
+ 
+- 
+<a title="View Certificate" href="https://drive.google.com/file/d/1pRVTA5cKpfg7VfzkOfIGR7MzY2fYOhd0/view" target="_blank">Generative AI for Beginneres</a>
+
+        Udemy (Aakriti E-learninig Academmy)
+        Issued On: June 2026
 
 - 
 <a title="View Certificate" href="https://drive.google.com/file/d/1OgKbiQ3j8FreghgDOoYfn3ohrSBdCWl0/view" target="_blank">Infosys Certified Selenium Advance Automation Tester.</a>

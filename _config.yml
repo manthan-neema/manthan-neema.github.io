@@ -6,8 +6,7 @@ author:
 # The `>` after `description:` means to ignore line-breaks until next key.
 # If you want to omit the line-break after the end of text, use `>-` instead.
 description: >
-  Greetings! My name is Manthan Neema,
-  an accomplished Software Engineer Tester with over 5+ years of experience in the IT industry.
+  I am Manthan Neema, a Quality Assurance Engineer with over 6 years of experience in UI and API testing. I design and maintain automation frameworks, integrate tests into CI/CD pipelines, and help teams improve release quality and test efficiency.
 
 # Build settings
 theme: minima
